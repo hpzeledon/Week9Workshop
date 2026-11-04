@@ -12,7 +12,7 @@ public class SessionPlanner {
 
         double sessionDuration = totalMinutes / 60.0;
 
-        System.out.println("Total hours: " + sessionDuration);
+        System.out.printf("Total hours: %.2f hours%n", sessionDuration);
 
 
         }
