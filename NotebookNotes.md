@@ -37,3 +37,27 @@ The program uses a `do-while` loop to repeatedly display a study menu. The `swit
 I learned that `break` inside a `switch` does not automatically stop the surrounding `do-while` loop. The menu continues until the user enters 0. I also practiced using `default` to handle unsupported options.
 
 **Testing:** All four test cases worked as expected.
+
+## Exercise 5 – Track a Savings Target
+
+**Concepts practiced:** `while` loops, counters, accumulators, and loop conditions.
+
+**Program explanation:**
+
+The program calculates how many weeks are needed to reach a savings target. The `balance` variable works as an accumulator because it increases by the weekly deposit, while `week` works as a counter because it increases by one after each deposit.
+
+**Additional Tests:**
+
+- Target 28: 4 weeks, final balance 28.
+- Target 0: 0 weeks, no deposits needed.
+
+**Reflection:**
+
+Using `balance != target` would be unsafe because the balance could skip over the exact target. For example, deposits of 7 would increase the balance from 28 to 35 without ever reaching exactly 30.
+
+If the weekly deposit were zero and the target were positive, the loop would never end because the balance would not increase.
+
+I learned that a `while` loop checks its condition before each iteration and that the loop must make progress toward its stopping condition.
+
+**Testing:** All three test cases produced the expected results.
+
