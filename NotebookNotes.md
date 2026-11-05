@@ -24,3 +24,16 @@ Reading a token takes the next individual value from the input, while reading a 
 ## Exercise 3 - Calculate a Delivery Fee
 
 In this exercise, I practiced using logical operators to combine multiple conditions. I learned that `&&` requires both conditions to be true, while `||` only requires one. I also learned how to validate a subtotal before calculating the delivery fee and total. All five test cases produced the expected results.
+
+## Exercise 4 – Build a Repeating Menu
+
+**Concepts practiced:** `switch`, `case`, `break`, `default`, `do-while`, and `Scanner`.
+
+**Program explanation:**
+
+The program uses a `do-while` loop to repeatedly display a study menu. The `switch` statement selects an action based on the user's input. Each `break` exits the `switch`, while the loop condition determines whether the menu should appear again.
+**Reflection:**
+
+I learned that `break` inside a `switch` does not automatically stop the surrounding `do-while` loop. The menu continues until the user enters 0. I also practiced using `default` to handle unsupported options.
+
+**Testing:** All four test cases worked as expected.
