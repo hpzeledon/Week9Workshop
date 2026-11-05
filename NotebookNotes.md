@@ -61,3 +61,75 @@ I learned that a `while` loop checks its condition before each iteration and tha
 
 **Testing:** All three test cases produced the expected results.
 
+## Exercise 6 – Accept Only Valid Input
+
+**File:** `ValidatedMinutes.java`
+
+### Concepts Practiced
+- Input validation using `while` loops.
+- Converting Strings into integers with `Integer.parseInt()`.
+- Handling invalid input using `try/catch`.
+- Using a Boolean variable to control a loop.
+
+### How the Program Works
+
+The program asks the user to enter study minutes between 1 and 120. It reads the input as a String and tries to convert it into an integer.
+
+If the input is not a whole number, the program displays an error message. If the number is outside the allowed range, it asks the user to try again.
+
+The loop continues until a valid number is entered.
+
+### Test Results
+
+| Input | Expected Output | Actual Result |
+|---|---|---|
+| hello | Enter a whole number | Passed |
+| -3 | Use 1 through 120 | Passed |
+| 121 | Use 1 through 120 | Passed |
+| 2.5 | Enter a whole number | Passed |
+| 45 | Accepted: 45 | Passed |
+
+### Conversion Failure vs. Range Failure
+
+A conversion failure happens when the input cannot be converted into an integer, such as "hello" or "2.5".
+
+A range failure happens when the input is a valid integer but is outside the allowed range, such as -3 or 121.
+
+### Reflection
+
+In this exercise, I learned how to handle invalid user input without stopping the program. I also practiced using a Boolean variable to control a loop and `try/catch` to handle conversion errors.
+
+One important thing I learned is that a number can be a valid integer but still be outside the range required by the program.
+
+### Code
+
+    import java.util.Scanner;
+    
+    public class ValidatedMinutes {
+    public static void main(String[] args) {
+
+
+
+        Scanner input = new Scanner(System.in);
+        boolean accepted = false;
+
+        while (!accepted) {
+
+        System.out.print("Enter study minutes: ");
+        String text = input.nextLine().trim();
+
+        try {
+            int minutes = Integer.parseInt(text);
+            if (minutes >= 1 && minutes <= 120) {
+                System.out.println("Accepted: " + minutes);
+                accepted = true;
+            } else {
+                System.out.println("Use 1 through 120");
+            }
+
+        } catch (NumberFormatException ex) {
+            System.out.println("Enter a whole number");
+        } }
+    }
+    }
+
