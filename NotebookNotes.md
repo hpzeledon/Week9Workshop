@@ -20,3 +20,7 @@ Reading a token takes the next individual value from the input, while reading a 
 - 45 minutes, Ana Lee: Valid profile displayed.
 - 45 minutes, name with extra spaces: Spaces at the beginning and end are removed.
 - 45 minutes, spaces only: Invalid name displayed.
+
+## Exercise 3 - Calculate a Delivery Fee
+
+In this exercise, I practiced using logical operators to combine multiple conditions. I learned that `&&` requires both conditions to be true, while `||` only requires one. I also learned how to validate a subtotal before calculating the delivery fee and total. All five test cases produced the expected results.
