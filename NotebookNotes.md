@@ -196,3 +196,31 @@ The `rowTotal` variable resets to zero at the beginning of each student's row. I
 The `grandTotal` variable stays outside both loops because it needs to accumulate all the values. I used the `dayTotals` array to combine values from different rows that belong to the same day.
 
 The average is calculated using the number of cells rather than manually entering 9, so the program also works with other grid sizes.
+
+## Exercise 10 – Refactor an Analyzer
+
+**File:** `MinutesAnalyzer.java`
+
+In this exercise, I practiced creating static methods to organize calculations instead of putting everything inside the main method.
+
+I created three methods:
+
+- `sum()` takes an integer array and returns the total of its values. It returns 0 if the array is empty.
+- `countAtLeast()` takes an array and a threshold, then counts how many values meet or exceed that threshold. It returns 0 for an empty array.
+- `average()` takes an array and returns its decimal average. It uses the `sum()` method to calculate the total and throws an `IllegalArgumentException` if the array is empty.
+
+**Expected results:**
+
+For the original array, the total is 140, the count at threshold 30 is 3, and the average is 28.0.
+
+For the array `{1, 2}`, the average is 1.5.
+
+For an empty array, the sum and count are 0, while the average produces the expected exception.
+
+**Reflection:**
+
+I learned that using methods makes the program easier to read and allows the same calculations to be reused with different arrays.
+
+Returning a value is more useful than printing inside a calculation method because the result can be stored or used in another operation.
+
+An empty array cannot have an arithmetic average because there are no values to divide by, so the program throws an exception instead.
