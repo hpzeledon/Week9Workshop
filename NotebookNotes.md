@@ -224,3 +224,151 @@ I learned that using methods makes the program easier to read and allows the sam
 Returning a value is more useful than printing inside a calculation method because the result can be stored or used in another operation.
 
 An empty array cannot have an arithmetic average because there are no values to divide by, so the program throws an exception instead.
+
+## Exercise 11 – Revisit the Seven-Game Challenge
+
+**File:** `PlayerConsistency.java`
+
+In this exercise, I worked with arrays, methods, and loops to analyze a player's scores from seven games.
+
+The program first stores all seven scores in an array. Then it calculates the average using a separate method and checks which games scored above that average.
+
+**Test Results:**
+
+**Test 1:** 12, 18, 10, 20, 15, 22, 8
+
+- Average: 15.00
+- Games above average: 2, 4, and 6
+- Result: Needs more consistency
+
+**Test 2:** Seven games with 10 points each
+
+- Average: 10.00
+- No games above average
+- Result: Needs more consistency
+
+**Test 3:** 0, 10, 10, 10, 10, 10, 10
+
+- Average: 8.57
+- Six games above average
+- Result: Consistent performance
+
+**Reflection:**
+
+I learned why it is useful to store values in an array before analyzing them. The average depends on all seven scores, so I cannot reliably decide which games are above average while the first few scores are still being entered.
+
+I also practiced using a separate method to calculate the average and using a second loop to check the scores.
+
+A score equal to the average does not count because the condition uses `>` instead of `>=`.
+
+## Exercise 12 – Create a Study Tracker
+
+**Files:** `StudyTracker.java` and `StudyTrackerDemo.java`
+
+In this exercise, I practiced creating a class with private fields, a constructor, and instance methods.
+
+The StudyTracker class stores a student's name and total study minutes. The constructor sets the name and starts the total at zero.
+
+The `addSession()` method only accepts sessions between 1 and 120 minutes. Invalid sessions return false without changing the total. The getter methods return the student's name and total minutes, while `hasReachedGoal()` checks whether the student reached a specific goal.
+
+**Expected Results:**
+
+Ana's sessions of 25 and 35 minutes are accepted, but -5 is rejected. Her total is 60 minutes, so she reaches her goal.
+
+Ben's session of 20 minutes is accepted. His total is 20, so he does not reach the goal.
+
+I also tested 0 and 121 minutes on Ana. Both should be rejected, keeping her total at 60.
+
+**Reflection:**
+
+I learned that each object has its own data, even when both objects are created from the same class.
+
+Using private fields helps protect the information because other classes cannot change it directly. Instead, the `addSession()` method checks if the input is valid before updating the total.
+
+I also learned how constructors initialize objects and how instance methods work with the data of a specific object.
+
+## Final Reflection – Logic Workshop Week 9
+
+### Self-Check and Reasoning Notes
+
+During this workshop, I practiced Java fundamentals, including variables, conditional statements, loops, arrays, methods, input validation, and basic object-oriented programming.
+
+I worked through the first exercises step by step and corrected some mistakes while testing my code in IntelliJ IDEA.
+
+### Mistakes I Made and Corrected
+
+**Exercise 3 – Logical Operators**
+
+One mistake I made was writing `member = true` inside a condition instead of using `member` directly.
+
+I learned that `=` assigns a value, while `==` compares values. Since `member` is already a Boolean variable, I can use it directly with `&&`.
+
+I corrected the condition to:
+
+`(subTotal >= 50) || (member && subTotal >= 30)`
+
+Testing a subtotal of 30 with membership set to false helps reveal this mistake because the customer should not receive free delivery.
+
+**Exercise 4 – Repeating Menu**
+
+At first, I displayed `3 Exit` even though the loop was supposed to stop when the user entered 0.
+
+I corrected the menu to display `0 Exit` and completed the `switch` statement with the required cases.
+
+I also learned that `break` exits the `switch`, while the condition of the `do-while` determines whether the menu repeats.
+
+**Exercise 7 – Arrays and Averages**
+
+I originally declared two variables for the total but only used one of them. I removed the unnecessary variable.
+
+I also wrote the average calculation without converting the total to a `double`. This could cause integer division and remove the decimal part.
+
+I corrected the calculation to:
+
+`double dailyAverage = (double) totalMinutes / minutes.length;`
+
+With the original values, the result was still 28.0, so this mistake was easier to understand by considering an array whose average was not a whole number.
+
+### Connecting the Concepts
+
+**1. How are an array index and a displayed item number different?**
+
+Array indexes in Java start at 0, while displayed day or game numbers usually start at 1. For example, `minutes[0]` represents the first day. This is why I use `i + 1` when displaying a day or game number.
+
+**2. What should happen when an object rejects an operation?**
+
+The object's data should remain unchanged. In Exercise 12, an invalid study session must return false without adding minutes to the student's total.
+
+**3. Why are methods useful?**
+
+Methods allow calculations to be reused without repeating code. They also make programs easier to understand because each method has a specific responsibility.
+
+**4. Why do some exercises need a second loop?**
+
+Sometimes a calculation depends on all the values in an array. In Exercise 11, I need to calculate the average of seven games before identifying which scores are above that average.
+
+### Preparation for the Next OOP Lesson
+
+For the next lesson, I would create a class called `PracticeRecord`.
+
+It would have two private fields:
+
+- `studentName`: stores the student's name.
+- `totalMinutes`: stores the accumulated practice time.
+
+It would also have two instance methods:
+
+- `addPractice(int minutes)`: adds practice minutes only when the duration is valid.
+- `getTotalMinutes()`: returns the current total without modifying it.
+
+The main rule would be that invalid practice durations must not change the stored total.
+
+One question I still have is when it is better to use a constructor to set initial values instead of assigning them directly in the fields.
+
+### Final Reflection
+
+This workshop helped me understand how different Java concepts work together. The most useful part for me was learning to identify mistakes in my own code, especially with logical operators and integer division.
+
+I completed the earlier exercises through guided practice and used AI assistance to finish the later exercises more efficiently. I still need to verify some of the final programs in IntelliJ.
+
+Overall, I feel more comfortable reading Java code and understanding how conditions, loops, arrays, and methods work together.
