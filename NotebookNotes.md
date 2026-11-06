@@ -133,3 +133,24 @@ One important thing I learned is that a number can be a valid integer but still 
     }
     }
 
+## Exercise 7 – Summarize Practice Minutes
+
+**File:** `PracticeSummary.java`
+
+**Concepts practiced:** Arrays, `for` loops, accumulators, counters, maximum values, and array indexes.
+
+**Program explanation:**
+
+The program goes through an array containing five days of study minutes. It calculates the total, daily average, number of days with at least 30 minutes, and the highest number of minutes with its corresponding day.
+
+**Results:**
+- Total: 140 minutes
+- Daily average: 28.0 minutes
+- Days with at least 30 minutes: 3
+- Maximum: 40 minutes on day 4
+
+**Reflection:**
+
+I used a `for` loop to go through each element in the array. I learned that array indexes start at 0, so I need to add 1 when displaying the day number.
+
+Using `>` instead of `>=` when updating the maximum keeps the earliest day if two days have the same highest value. Also, using `i < minutes.length` prevents accessing an index outside the array.
