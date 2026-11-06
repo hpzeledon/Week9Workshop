@@ -174,3 +174,25 @@ I learned how to use a linear search to find a String inside an array. The varia
 Using `break` after finding a match ensures that the program returns the first occurrence of a code, even when duplicates exist in the array.
 
 I also learned that `equalsIgnoreCase()` compares String contents without considering capitalization, unlike `==`, which compares object references.
+
+## Exercise 9 – Analyze a Practice Grid
+
+**File:** `PracticeGrid.java`
+
+In this exercise, I worked with a two-dimensional array and nested `for` loops. Each row represents a student, and each column represents a practice day.
+
+The program calculates the total for each student, the total for each day, the grand total, and the average per cell.
+
+**Expected results:**
+- Student totals: 6, 6, and 7.
+- Day totals: 5, 8, and 6.
+- Grand total: 19.
+- Average: 2.11.
+
+**Notes:**
+
+The `rowTotal` variable resets to zero at the beginning of each student's row. If it were initialized only once before the outer loop, the student totals would keep adding up instead of showing separate totals.
+
+The `grandTotal` variable stays outside both loops because it needs to accumulate all the values. I used the `dayTotals` array to combine values from different rows that belong to the same day.
+
+The average is calculated using the number of cells rather than manually entering 9, so the program also works with other grid sizes.
