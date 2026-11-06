@@ -154,3 +154,23 @@ The program goes through an array containing five days of study minutes. It calc
 I used a `for` loop to go through each element in the array. I learned that array indexes start at 0, so I need to add 1 when displaying the day number.
 
 Using `>` instead of `>=` when updating the maximum keeps the earliest day if two days have the same highest value. Also, using `i < minutes.length` prevents accessing an index outside the array.
+
+## Exercise 8 – Find a Book Code
+
+**File:** `BookSearch.java`
+
+**Concepts practiced:** Arrays, linear search, String comparison, `equalsIgnoreCase()`, sentinel values, and `break`.
+
+**Program explanation:**
+
+The program asks the user for a book code and searches through an array. It uses `equalsIgnoreCase()` to compare the codes without considering capitalization.
+
+If a match is found, the program displays its shelf position, starting at 1. If no match is found, it displays "Code not found". Empty input is rejected before searching.
+
+**Reflection:**
+
+I learned how to use a linear search to find a String inside an array. The variable `foundIndex` starts at -1 because -1 is not a valid array index, making it useful for indicating that no match was found. Starting with 0 would be confusing because index 0 is a valid position.
+
+Using `break` after finding a match ensures that the program returns the first occurrence of a code, even when duplicates exist in the array.
+
+I also learned that `equalsIgnoreCase()` compares String contents without considering capitalization, unlike `==`, which compares object references.
